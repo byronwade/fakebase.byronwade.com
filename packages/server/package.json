@@ -26,7 +26,7 @@
   "dependencies": {
     "@byronwade/auth": "workspace:*",
     "@byronwade/core": "workspace:*",
-    "ws": "^8.21.0"
+    "ws": "^8.21.1"
   },
   "devDependencies": {
     "@byronwade/adapter-memory": "workspace:*",
