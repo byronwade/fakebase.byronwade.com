@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@byronwade/adapter-memory": "workspace:*",
-    "@supabase/supabase-js": "^2.45.0",
+    "@supabase/supabase-js": "^2.112.3",
     "@types/node": "^22.0.0",
     "@types/ws": "^8.18.1",
     "typescript": "^5.5.0",
