@@ -18,7 +18,6 @@ const PRODUCTS: { name: string; desc: string; href: string; mark: string; main?:
   { name: "GoodMarks", desc: "Review routing", href: "https://goodmarks.io", mark: "G" },
   { name: "SignalRoute", desc: "Beautiful phone & SMS", href: "https://getsignalroute.com", mark: "S" },
   { name: "Dits", desc: "Large-file version control", href: "https://dits.byronwade.com", mark: "D" },
-  { name: "Wormhole", desc: "Instant file transfer", href: "https://wormhole.byronwade.com", mark: "W" },
 ];
 
 /**
